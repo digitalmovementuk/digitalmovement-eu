@@ -150,6 +150,9 @@ export function Footer() {
             <span>Berlin, Deutschland</span>
           </div>
         </div>
+        <p className="mt-4 text-center text-[12px] text-ink-muted">
+          Powered by <a href="https://mullerboutique.com/" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">Müller Boutique Agency</a>
+        </p>
       </div>
     </footer>
   );
